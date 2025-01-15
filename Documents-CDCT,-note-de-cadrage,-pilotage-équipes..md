@@ -3,4 +3,7 @@
 [Note de cadrage](https://github.com/user-attachments/files/18426083/note_cadrage.pdf)
 
 > [!NOTE]
+> Placer calendrier prévisionnel ici
+
+> [!NOTE]
 > Placer document de pilotage ici
