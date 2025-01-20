@@ -11,3 +11,5 @@
 [Document de pilotage équipe](https://github.com/user-attachments/files/18441823/Pilotage_equipe_projet_Digicheese.pdf)
 
 [Calendrier prévisionnel](https://github.com/user-attachments/files/18478129/calendrier_previsionnel.pdf)
+
+[Présentation client](https://github.com/user-attachments/files/18478415/presentation_finale.pdf)
